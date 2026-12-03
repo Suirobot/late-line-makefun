@@ -10,11 +10,11 @@ import { dirname } from "node:path";
 const OUT = "/output/entry.txt";
 
 // The excuse, beat by beat: the apology first, then the scene
-// that caused the delay, then the deadpan reason it lasted.
+// that caused the delay, then the deadpan verdict on who won it.
 const PARTS = [
-  "Sorry I'm late — my bus was stuck behind a goose",
-  "crossing the road for ten minutes,",
-  "and nobody wanted to argue with it.",
+  "Sorry I'm late — my bus driver spent 11 minutes",
+  "negotiating with a goose in the middle of Route 8.",
+  "The goose won.",
 ];
 const LINE = PARTS.join(" ");
 
